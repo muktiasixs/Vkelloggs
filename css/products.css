@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-family: 'news-cycle', sans-serif;
+    background-color: var(--bg);
+    color: #fff;
+    padding-top: 100px;
+  }
+
+/* Menu Section ------------------------- */
+.menu t {
+  padding: 8rem 7% 1.4rem;
+}
+
+.menu h2 {
+  text-align: center;
+  font-size: 2.6rem;
+  margin-bottom: 2rem;
+  margin-top: 2rem;
+}
+
+.menu h3 {
+    text-align: center;
+    max-width: 30rem;
+    margin-left: 6rem;
+    font-weight: 100;
+    line-height: 1.6;
+}
+
+.menu .row,
+.menu .row_2 {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+    margin-left: 18rem;
+}
+
+.menu .row .menu-card,
+.menu .row_2 .menu-card {
+    text-align: center;
+    padding-bottom: 4rem;
+}
+
+.menu .row .menu-card img,
+.menu .row_2 .menu-card img {
+    width: 80%;
+}
+
+.menu .row .menu-card .menu-card-title,
+.menu .row_2 .menu-card .menu-card-title {
+    margin: 1rem auto 0.5rem;
+}
+
+.row h3 {
+  width: 250px;
+}
+
+@media (max-width: 1366px) {
+  html {
+    font-size: 75%;
+  }
+}
+
+  /* Tablet */
+@media (max-width: 758px) {
+  html {
+    font-size: 62.5%;
+  }
+
+  .menu h3 {
+    text-align: center;
+    max-width: 30rem;
+    font-weight: 100;
+    line-height: 1.6;
+}
+
+  .menu .row,
+  .menu .row_2 {
+      display: flex;
+      flex-wrap: wrap;
+      margin-top: 2rem;
+      margin-left: 7rem;
+  }
+
+  .menu .row .menu-card img{
+    object-fit: cover;
+    object-position: center;
+ 
+  }
+  .menu .row_2 .menu-card img {
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .menu p {
+    font-size: 1.2rem;
+  }
+
+}
+
+  /* Mobile Phone */
+  @media (max-width: 450px) {
+    html {
+      font-size: 55%;
+    }
+
+    .menu h3 {
+      text-align: center;
+      max-width: 30rem;
+      font-weight: 100;
+      line-height: 1.6;
+  }
+  
+  }

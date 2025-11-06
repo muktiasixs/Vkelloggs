@@ -1,0 +1,62 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-family: 'news-cycle', sans-serif;
+    background-color: var(--bg);
+    color: #fff;
+    padding-top: 100px;
+  }
+
+  /* about ------------------------- */
+
+  .aboutus {
+    flex: 1 1 35rem;
+    padding: 0 5rem;
+    padding-top: 2rem;
+    padding-bottom: 11.1rem;
+  }
+  
+  .aboutus h3 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+  }
+  
+  .aboutus p {
+    margin-bottom: 0.8rem;
+    font-size: 1.3rem;
+    font-weight: 100;
+    line-height: 1.6;
+  }
+
+@media (max-width: 1366px) {
+  html {
+    font-size: 75%;
+  }
+}
+
+/* Tablet */
+@media (max-width: 758px) {
+  html {
+    font-size: 62.5%;
+  }
+
+
+}
+
+/* Mobile Phone */
+@media (max-width: 450px) {
+  html {
+    font-size: 55%;
+  }
+}

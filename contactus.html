@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vkelloggs</title>
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,300;0,400;0,700;1,700&display=swap" rel="stylesheet"> <!-- poopinds -->
+<link href="https://fonts.googleapis.com/css2?family=News+Cycle:wght@400;700&display=swap" rel="stylesheet"> <!-- news cycle -->
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet"> <!-- pacifico -->
+
+  <!-- Feather Icons -->
+  <script src="https://unpkg.com/feather-icons"></script>
+
+  <!-- My Style -->
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/contactus.css">
+</head>
+
+<body>
+
+  <!-- Navbar start -->
+  <nav class="navbar">
+    <a href="#" class="navbar-logo">Vkellogg's.</a>
+
+    <div class="navbar-nav">
+      <a href="../home.html" target="_self">Home</a>
+      <a href="../products.html" target="_self">Product</a>
+      <a href="../recipes.html" target="_self">Recipes</a>
+      <a href="../aboutus.html" target="_self"><b>About Us</b></a>
+    </div>
+
+    <div class="navbar-extra">
+      <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+    </div>
+
+  </nav>
+<!-- Navbar end -->
+
+<!-- Contact Section Start -->
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm" class="contact-form">
+      <div class="input-group">
+        <label for="firstName">First Name:</label>
+        <input type="text" id="firstName" name="firstName" required>
+      </div>
+      <div class="input-group">
+        <label for="lastName">Last Name:</label>
+        <input type="text" id="lastName" name="lastName" required>
+      </div>
+      <div class="input-group">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+      <div class="input-group">
+        <label for="phone">Phone Number:</label>
+        <input type="text" id="phone" name="phone" required>
+      </div>
+      <div class="input-group">
+        <label for="inquiry"></label>
+        <select id="inquiry" name="inquiry">
+          <option value="">Select--</option>
+          <option value="product">Product Inquiry</option>
+          <option value="order">Status</option>
+          <option value="complaint">Complaintment</option>
+          <option value="feedback">Feedback</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+<!-- Footer start -->
+<footer>
+    <div class="socials">
+        <a href="#"><i data-feather="instagram"></i></a>
+        <a href="#"><i data-feather="twitter"></i></a>
+        <a href="#"><i data-feather="facebook"></i></a>
+    </div>
+
+    <div class="links">
+        <a href="../contactus.html">Contact Us</a>
+        <a href="../aboutus.html">About Us</a>
+    </div>
+
+    <div class="credit">
+        <p>&copy; 2024 VKellogg's. All rights reserved.</p>
+    </div>
+    </footer>
+    <!-- Footer end -->
+
+
+
+    <!-- Feather Icons -->
+    <script>
+    feather.replace()
+    </script>
+
+    <!-- My Javascript -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>

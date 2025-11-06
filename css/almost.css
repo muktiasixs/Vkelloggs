@@ -1,0 +1,125 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-family: 'news-cycle', sans-serif;
+    background-color: var(--bg);
+    color: #fff;
+    padding-top: 100px;
+  }
+
+
+  .recipes {
+    padding: 2rem 7% 1.4rem;
+  }
+  
+  .recipes .row {
+    display: flex;
+  }
+
+  .recipes .row .content {
+    flex: 1 1 35rem;
+    padding: 0 1rem;
+  }
+
+  .recipes .row .content h3 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+  }
+  
+  .recipes .row .content p {
+    margin-bottom: 0.8rem;
+    font-size: 1.3rem;
+    font-weight: 100;
+    line-height: 1.6;
+  }
+
+  .recipes .row .content .ingredients {
+    margin-top: 20px;
+  }
+
+  .recipes .row .content .ingredients p {
+    border-bottom: #ccc 1px solid;
+    margin-left: 20px;
+  }
+
+  .recipes .row .content .directions p {
+    margin-left: 20px;
+  }
+
+
+  
+  .recipes .row .recipes-img {
+    mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 40%, rgba(0, 0, 0, 0));
+  }
+  
+
+
+  @media (max-width: 1366px) {
+    html {
+      font-size: 75%;
+    }
+  }
+  
+    /* Tablet */
+  @media (max-width: 758px) {
+    html {
+      font-size: 62.5%;
+    }
+  
+    .menu h3 {
+      text-align: center;
+      max-width: 30rem;
+      font-weight: 100;
+      line-height: 1.6;
+  }
+  
+    .menu .row {
+        display: flex;
+        flex-wrap: wrap;
+        margin-top: 2rem;
+        margin-left: 7rem;
+    }
+  
+    .menu .row .menu-card img{
+      object-fit: cover;
+      object-position: center;
+   
+    }
+    .menu .row_2 .menu-card img {
+      object-fit: cover;
+      object-position: center;
+    }
+  
+    .menu p {
+      font-size: 1.2rem;
+    }
+  
+  }
+  
+    /* Mobile Phone */
+    @media (max-width: 450px) {
+      html {
+        font-size: 55%;
+      }
+  
+      .menu h3 {
+        text-align: center;
+        max-width: 30rem;
+        font-weight: 100;
+        line-height: 1.6;
+    }
+    
+    }

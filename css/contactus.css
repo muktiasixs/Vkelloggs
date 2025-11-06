@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'news-cycle', sans-serif;
+    background-color: var(--bg);
+    color: #fff;
+    padding-top: 100px;
+    
+}
+
+/* form --------------------------------- */
+.contact h2 {
+  text-align: center;
+  font-size: 2.6rem;
+  margin-bottom: 3rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    margin: auto;
+}
+
+label {
+    margin-bottom: 5px;
+}
+
+input, select {
+    margin-bottom: 20px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.input-group {
+    position: relative;
+    margin: 5px;
+}
+
+.input-group label {
+    position: absolute;
+    top: -16%;
+    left: 5px;
+    transform: translateY(-50%);
+    font-size: 16px;
+    
+}
+
+.input-group input {
+    width: 300px;
+    height: 40px;
+    border-radius: 6px;
+}
+
+.input-group select {
+    width: 300px;
+    height: 40px;
+    border-radius: 6px;
+}
+
+button {
+    padding: 10px;
+    background-color: #282828;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #B91919;  
+}
+
+@media (max-width: 1366px) {
+    html {
+      font-size: 75%;
+    }
+  }
+
+/* Tablet */
+@media (max-width: 758px) {
+    html {
+      font-size: 62.5%;
+    }
+  
+
+  }
+
+
+  /* Mobile Phone */
+  @media (max-width: 450px) {
+    html {
+      font-size: 55%;
+    }
+  }

@@ -1,0 +1,79 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-family: 'news-cycle', sans-serif;
+    background-color: var(--bg);
+    color: #fff;
+    padding-top: 100px;
+  }
+
+
+  main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 160px);
+  }
+
+  .product {
+      text-align: center;
+  }
+
+  .product h1 {
+    margin-bottom: 20px;
+  }
+
+  .product img {
+      width: 300px;
+  }
+
+  .product-info {
+      margin-top: 20px;
+  }
+  
+
+
+  @media (max-width: 1366px) {
+    html {
+      font-size: 75%;
+    }
+  }
+  
+    /* Tablet */
+  @media (max-width: 758px) {
+    html {
+      font-size: 62.5%;
+    }
+  
+  }
+  
+    /* Mobile Phone */
+    @media (max-width: 450px) {
+      html {
+        font-size: 55%;
+      }
+  
+      .product {
+        text-align: center;
+        max-width: 30rem;
+        font-weight: 100;
+        line-height: 1.6;
+    }
+
+      .product img {
+        align-content: center
+      };
+    
+    }
